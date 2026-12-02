@@ -104,15 +104,15 @@ Requirements  →  User flows  →  Wireframes  →  Hi-fi UI  →  Design syste
   <tr>
     <td width="40%" valign="top">
       <b>Languages</b><br><br>
-      🇻🇳 Vietnamese · <sub>Native</sub><br>
-      🇰🇷 Korean · <sub>Business, TOPIK 5</sub><br>
-      🇬🇧 English · <sub>Working proficiency</sub>
+      🇻🇳 <b>Vietnamese</b><br><sub>Native</sub><br><br>
+      🇰🇷 <b>Korean</b><br><sub>Business · TOPIK 5</sub><br><br>
+      🇬🇧 <b>English</b><br><sub>Working proficiency</sub>
     </td>
     <td width="60%" valign="top">
       <b>Education</b><br><br>
-      🎓 <b>Sejong University</b>, Seoul · <sub>Master's, Communication · 2026 – present</sub><br>
-      🎓 <b>Soongsil University</b>, Seoul · <sub>B.S. Global Media · 2022 – Aug 2026</sub><br>
-      🎓 <b>UFLS, University of Danang</b> · <sub>English (Tourism) · 2019 – 2021</sub>
+      🎓 <b>Sejong University</b>, Seoul<br><sub>Master's, Communication · 2026 – present</sub><br><br>
+      🎓 <b>Soongsil University</b>, Seoul<br><sub>B.S. Global Media · 2022 – Aug 2026</sub><br><br>
+      🎓 <b>UFLS, University of Danang</b><br><sub>English (Tourism) · 2019 – 2021</sub>
     </td>
   </tr>
 </table>
