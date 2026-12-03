@@ -6,15 +6,16 @@
   <a href="https://vothiphuong02.github.io/"><img src="https://img.shields.io/badge/Portfolio-vothiphuong02.github.io-2F5BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://vothiphuong02.github.io/#read-cv"><img src="https://img.shields.io/badge/Read_my_CV-0E1116?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Read my CV"></a>
   <a href="https://vothiphuong02.github.io/cv.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-FF6A4D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV (PDF)"></a>
-  <a href="https://linkedin.com/in/phuong-vo-602670255"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/vo-thi-phuong-602670255"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.upwork.com/freelancers/~01f4b31996ff598277"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
   <a href="mailto:vothiphuongnvx@gmail.com"><img src="https://img.shields.io/badge/Email-5B3FC4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <h3 align="center">안녕하세요 · Xin chào · Hi there 👋</h3>
 
-I'm **Phuong**, a UX/UI designer and developer in **Seoul**. I'm Assistant Manager and UX/UI designer at **JRF Korea**, a Korea–Vietnam remittance company, where I own the app's GUI end to end: from stakeholder requirements to design system to handoff.
+I'm **Phuong**, a UX/UI designer and developer in **Seoul**. I'm Assistant Manager and UX/UI designer at **JRF Korea**, a remittance company that sends money from Korea to 80+ countries, where I own the app's GUI end to end: from stakeholder requirements to design system to handoff.
 
-I also **build what I design** (Android, React, Firebase), and two years in marketing and customer support keep my work grounded in real user feedback.
+I also **build what I design** (Android, React, Firebase), and two years in marketing and customer support keep my work grounded in real user feedback. Working daily in Vietnamese, Korean and English, I also help teams **translate and localize** apps and content between Korean and Vietnamese.
 
 <table>
   <tr>
@@ -33,7 +34,7 @@ I also **build what I design** (Android, React, Firebase), and two years in mark
       <a href="https://vothiphuong02.github.io/#jrf"><img src="assets/jrf-thumb.jpg" alt="JRF Remittance app promo" width="100%"></a>
       <h3>JRF Remittance App</h3>
       <img src="https://img.shields.io/badge/Shipped-2F5BFF?style=flat-square" alt="Shipped"> <img src="https://img.shields.io/badge/Fintech-555?style=flat-square" alt="Fintech"> <img src="https://img.shields.io/badge/iOS_&_Android-555?style=flat-square" alt="iOS and Android"><br><br>
-      Lead UX/UI, 2024 – now. Money transfer from Korea to Vietnam. I turn Korean stakeholder requirements into flows, wireframes and hi-fi UI, and built the Figma design system the developers ship from.<br><br>
+      Lead UX/UI, 2024 – now. Money transfer from Korea to 80+ countries. I turn Korean stakeholder requirements into flows, wireframes and hi-fi UI, and built the Figma design system the developers ship from.<br><br>
       <b><a href="https://vothiphuong02.github.io/#jrf">Read case study →</a></b>
     </td>
     <td width="50%" valign="top">
